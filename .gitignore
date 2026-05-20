@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# runtime outputs
+outputs/*.csv
+outputs/*.json
+outputs/*.md
+outputs/*.log
+
+# keep useful static/reference outputs out by default except placeholder
+!outputs/.gitkeep
+
+# local temp
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
